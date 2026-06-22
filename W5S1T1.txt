@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Web Page</title>
+</head>
+<body>
+<h1>Welcome to HTML</h1>
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+<p>My self</p>
+<p>I am <br>Jyothis</p>
+<p>Nigga</p>
+<p>Jyothis</p>
+<p>MITS</p>
+<hr>
+<p>AIML</p>
+<b>Bold Text</b><br>
+<strong>Strong Text</strong><br>
+<i>Italic Text</i><br>
+<em>Emphasized Text</em><br>
+<u>Underlined Text</u><br>
+<del>Deleted Text</del><br>
+<ins>Inserted Text</ins><br>
+<mark>Marked Text</mark><br>
+<small>Small Text</small><br>
+<big>Big Text</big><br>
+a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup><br>
+H<sub>2</sub>O<br>
+<a href="https://chatgpt.com/" target="_blank">ChatGPT</a><br>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSBlJfBj7pII4u-6N_Vyj_Hb1PAQf9i0pOVhIkFPqYg&s=10" width="300" height="400" alt="Placeholder Image"><br>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSBlJfBj7pII4u-6N_Vyj_Hb1PAQf9i0pOVhIkFPqYg&s=10" width="300" height="400" alt="Placeholder Image"><br>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSBlJfBj7pII4u-6N_Vyj_Hb1PAQf9i0pOVhIkFPqYg&s=10" width="300" height="400" alt="Placeholder Image"><br>
+<ul>
+    <li>Python</li>
+    <li>Java</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JS</li>
+</ul>
+<ol>
+    <li>Maths</li>
+    <li>Science</li>
+    <li>English</li>
+    <li>Physics</li>
+    <li>Chemistry</li>
+</ol>
+<ul>
+    <li>Frontend
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+        </ul>
+    </li>
+
+    <li>Backend
+        <ul>
+            <li>NodeJS</li>
+            <li>Python</li>
+        </ul>
+    </li>
+</ul>
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language used to create web pages.</dd>
+
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets used to style web pages.</dd>
+
+    <dt>JavaScript</dt>
+    <dd>A programming language used to make web pages interactive.</dd>
+</dl>
+<h2>Shopping List</h2>
+<ul>
+    <li>Milk</li>
+    <li>Bread</li>
+    <li>Eggs</li>
+    <li>Rice</li>
+    <li>Fruits</li>
+</ul>
+<a href="https://www.google.com" target="blank">Google</a><br>
+<a href="https://www.youtube.com" target="blank">YouTube</a><br>
+<a href="https://www.github.com" target="blank">Github</a><br>
+<a href="mailto:jyothisgjyothiswarreddy@gmail.com">Send Email</a><br>
+<a href="tel:+919000031870">Call Me</a><br>
+<a href="#section1">Go to Section 1</a>
+<br><br><br><br><br><br><br><br><br><br>
+<h2 id="section1">Section 1</h2>
+<p>This is the bookmarked section.</p>
+<a href="https://www.google.com">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7c3sTyWDzalS211PCmlqr0_R9wIdrPkO396iFbCJAMw&s=10" alt="Clickable Image" width="300">
+</a>
+<table border="3">
+    <tr>
+        <th>Student ID</th>
+        <th>Name</th>
+        <th>Department</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Alice</td>
+        <td>IT</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Bob</td>
+        <td>HR</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Charlie</td>
+        <td>Finance</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Diana</td>
+        <td>Marketing</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Edward</td>
+        <td>Operations</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <th colspan="3">Student Details</th>
+    </tr>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Department</th>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>Rahul</td>
+        <td>CSE</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Subject</th>
+    </tr>
+    <tr>
+        <td rowspan="2">Rahul</td>
+        <td>Maths</td>
+    </tr>
+    <tr>
+        <td>Physics</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <th>Subject</th>
+        <th>Marks</th>
+    </tr>
+    <tr>
+        <td>Maths</td>
+        <td>90</td>
+    </tr>
+    <tr>
+        <td>Physics</td>
+        <td>85</td>
+    </tr>
+    <tr>
+        <td>Chemistry</td>
+        <td>88</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <th>Day</th>
+        <th>9-10</th>
+        <th>10-11</th>
+        <th>11-12</th>
+    </tr>
+    <tr>
+        <td>Monday</td>
+        <td>Maths</td>
+        <td>Physics</td>
+        <td>English</td>
+    </tr>
+    <tr>
+        <td>Tuesday</td>
+        <td>Chemistry</td>
+        <td>Maths</td>
+        <td>Computer</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <th>Emp ID</th>
+        <th>Name</th>
+        <th>Salary</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Ravi</td>
+        <td>50000</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Anita</td>
+        <td>60000</td>
+    </tr>
+</table>
+<table border="1">
+    <tr>
+        <th>Product ID</th>
+        <th>Product Name</th>
+        <th>Price</th>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>Laptop</td>
+        <td>50000</td>
+    </tr>
+    <tr>
+        <td>102</td>
+        <td>Mobile</td>
+        <td>20000</td>
+    </tr>
+    <tr>
+        <td>103</td>
+        <td>Headphones</td>
+        <td>1500</td>
+    </tr>
+</table>
+<h2>Registration Form</h2>
+
+<form>
+
+    <label>Name:</label>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Phone:</label>
+    <input type="tel" name="phone"><br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password"><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    <label>Hobbies:</label>
+    <input type="checkbox" name="hobby" value="Reading"> Reading
+    <input type="checkbox" name="hobby" value="Sports"> Sports
+    <input type="checkbox" name="hobby" value="Music"> Music
+    <br><br>
+
+    <label>Department:</label>
+    <select name="department">
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+    </select>
+    <br><br>
+
+    <label>Address:</label><br>
+    <textarea rows="4" cols="30"></textarea>
+    <br><br>
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob">
+    <br><br>
+
+    <label>Age:</label>
+    <input type="number" name="age">
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+    <input type="reset" value="Reset">
+
+</form>
+<form>
+
+    Text:
+    <input type="text"><br><br>
+
+    Password:
+    <input type="password"><br><br>
+
+    Email:
+    <input type="email"><br><br>
+
+    Number:
+    <input type="number"><br><br>
+
+    Date:
+    <input type="date"><br><br>
+
+    File:
+    <input type="file"><br><br>
+
+    Favorite Color:
+    <input type="color"><br><br>
+
+    Volume:
+    <input type="range" min="0" max="100"><br><br>
+
+    Search:
+    <input type="search" placeholder="Search"><br><br>
+
+    Website:
+    <input type="url" placeholder="https://example.com"><br><br>
+
+    Phone:
+    <input type="tel" placeholder="9876543210"><br><br>
+
+</form>
+<audio>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<video width="400" height="300">
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<video width="400" height="300" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+title="YouTube video player"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+<header>
+        <h1>Jyothis War Reddy</h1>
+        <p>CSE AIML Student | Web Developer</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#blog">Blog</a> |
+        <a href="#news">News</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <article>
+            <p>
+                I am a CSE AIML student interested in Web Development,
+                Python, AI and Machine Learning.
+            </p>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <h2>Blog</h2>
+
+        <article>
+            <h3>Learning HTML</h3>
+            <p>
+                HTML is the foundation of web development and is used
+                to structure web pages.
+            </p>
+        </article>
+
+        <article>
+            <h3>Learning CSS</h3>
+            <p>
+                CSS is used to style and design web pages.
+            </p>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- News Section -->
+    <section id="news">
+        <h2>Latest News</h2>
+
+        <article>
+            <h3>Technology News</h3>
+            <p>Artificial Intelligence is growing rapidly.</p>
+        </article>
+
+        <article>
+            <h3>Sports News</h3>
+            <p>Team India won an exciting cricket match.</p>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- Aside -->
+    <aside>
+        <h3>Quick Links</h3>
+        <ul>
+            <li>HTML Notes</li>
+            <li>CSS Notes</li>
+            <li>JavaScript Notes</li>
+        </ul>
+    </aside>
+
+    <hr>
+
+    <!-- Google Maps iframe -->
+    <section>
+        <h2>Google Maps</h2>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18..."
+            width="600"
+            height="300"
+            style="border:0;"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <hr>
+
+    <!-- YouTube iframe -->
+    <section>
+        <h2>YouTube Video</h2>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="YouTube Video"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <hr>
+
+    <!-- Webpage iframe -->
+    <section>
+        <h2>Embedded Webpage</h2>
+
+        <iframe
+            src="https://www.wikipedia.org"
+            width="800"
+            height="400">
+        </iframe>
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Email: jyothis@example.com</p>
+        <p>&copy; 2026 Portfolio Website</p>
+    </footer>
+
+<p>Copyright: &copy;</p>
+<p>Registered: &reg;</p>
+<p>Indian Rupee: &#8377;</p>
+<p>Euro: &euro;</p>
+<p>Ampersand: &amp;</p>
+<p>Less Than: &lt;</p>
+<p>Greater Than: &gt;</p>
+
+<h2>Emoji Examples</h2>
+
+<p>😀 Grinning Face</p>
+<p>😁 Beaming Face</p>
+<p>😂 Laughing Face</p>
+<p>😍 Heart Eyes</p>
+<p>😎 Cool Face</p>
+<p>❤️ Red Heart</p>
+<p>👍 Thumbs Up</p>
+<p>🎉 Party Popper</p>
+
+<header>
+        <h1>G Jyothis War Reddy</h1>
+        <p>Email: jyothis@example.com</p>
+        <p>Phone: +91 9876543210</p>
+    </header>
+
+    <hr>
+
+    <section>
+        <h2>Career Objective</h2>
+        <p>
+            To obtain a challenging position where I can apply my
+            technical skills and continuously learn new technologies.
+        </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Educational Qualifications</h2>
+
+        <table border="1">
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech (CSE AIML)</td>
+                <td>Madanapalle Institute of Technology and Science</td>
+            </tr>
+
+            <tr>
+                <td>Intermediate</td>
+                <td>SR Junior College, Anantapur</td>
+            </tr>
+
+            <tr>
+                <td>SSC</td>
+                <td>Keshava Reddy School</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Technical Skills</h2>
+
+        <ul>
+            <li>Python</li>
+            <li>C Programming</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>MySQL</li>
+            <li>Git</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Projects</h2>
+
+        <article>
+            <h3>Employee Management System</h3>
+            <p>
+                Developed using Python and MySQL for managing employee records.
+            </p>
+        </article>
+
+        <article>
+            <h3>Hand Gesture Recognition System</h3>
+            <p>
+                Developed using Python, OpenCV, TensorFlow, and MediaPipe.
+            </p>
+        </article>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Certifications</h2>
+
+        <ul>
+            <li>NPTEL Certification</li>
+            <li>NASSCOM Certification</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Internship</h2>
+
+        <p>
+            Completed Cyber Security Internship focused on network defense.
+        </p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Hobbies</h2>
+
+        <ul>
+            <li>Playing Games</li>
+            <li>Learning New Technologies</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 G Jyothis War Reddy</p>
+    </footer>
+<br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
